@@ -19,3 +19,4 @@ A high-consistency backend engine built with **Java** and **Spring Boot** design
 2. The system simulates a successful Stripe transaction.
 3. The engine creates two distinct ledger entries: one for the seller and one for the platform fee.
 4. Data can be retrieved via the `/api/payments/history` endpoint.
+   ![System Diagram](mkl_system_design.png)
